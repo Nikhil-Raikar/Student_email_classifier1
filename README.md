@@ -17,10 +17,6 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy
-
-Push the project to GitHub, then deploy `app.py` at https://share.streamlit.io/.
-
 ## Privacy
 
 Do not commit real confidential emails, personal information, credentials, or API keys.
